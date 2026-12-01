@@ -20164,11 +20164,11 @@
     "key": "DEVIL-7DB9-A171-D7AD-E588",
     "validation": "5471ccbc5f70400ab3d5161e257b4251",
     "createdAt": 1795217842852,
-    "expiresAt": 1796098327003,
+    "expiresAt": 1796145901172,
     "status": "ACTIVE",
     "extensionCount": 1,
-    "totalExtensionCount": 5,
-    "lastExtensionDate": "2026-11-30",
+    "totalExtensionCount": 6,
+    "lastExtensionDate": "2026-12-01",
     "banned": false
   },
   {
@@ -20213,7 +20213,7 @@
     "validation": "dd7bc5adb4c31213206fcfb3105737a1",
     "createdAt": 1795965243650,
     "expiresAt": 1796086571534,
-    "status": "ACTIVE",
+    "status": "EXPIRED",
     "extensionCount": 1,
     "totalExtensionCount": 1,
     "lastExtensionDate": "2026-11-30",
