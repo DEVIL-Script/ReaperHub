@@ -20224,11 +20224,11 @@
     "key": "DEVIL-58BA-F7C5-A215-0080",
     "validation": "2e54adc3094d790d88660af899e8dbf8",
     "createdAt": 1796133565395,
-    "expiresAt": 1796219965395,
-    "status": "EXPIRED",
+    "expiresAt": 1796345190339,
+    "status": "ACTIVE",
     "extensionCount": 1,
-    "totalExtensionCount": 1,
-    "lastExtensionDate": "2026-12-01",
+    "totalExtensionCount": 2,
+    "lastExtensionDate": "2026-12-03",
     "banned": false
   },
   {
