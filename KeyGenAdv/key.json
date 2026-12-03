@@ -18832,11 +18832,11 @@
     "key": "DEVIL-5DAB-3538-B29A-822C",
     "validation": "3d54c7234b2b9a999ce09e8d9e1274a5",
     "createdAt": 1790531023190,
-    "expiresAt": 1796189821130,
-    "status": "EXPIRED",
+    "expiresAt": 1796324615318,
+    "status": "ACTIVE",
     "extensionCount": 1,
-    "totalExtensionCount": 70,
-    "lastExtensionDate": "2026-12-01",
+    "totalExtensionCount": 71,
+    "lastExtensionDate": "2026-12-03",
     "banned": false
   },
   {
