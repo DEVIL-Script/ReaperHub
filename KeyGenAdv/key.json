@@ -20254,5 +20254,17 @@
     "totalExtensionCount": 0,
     "lastExtensionDate": "2026-12-04",
     "banned": false
+  },
+  {
+    "userId": "2ddda6429ed91a4b9aac00202b8deb30b6166f5ba34e5e3d8be53271ca200261",
+    "key": "DEVIL-F12A-1DC3-210A-870D",
+    "validation": "273afe1944071e4ee4416120382b61e7",
+    "createdAt": 1796379503394,
+    "expiresAt": 1796422703394,
+    "status": "ACTIVE",
+    "extensionCount": 0,
+    "totalExtensionCount": 0,
+    "lastExtensionDate": "2026-12-04",
+    "banned": false
   }
 ]
