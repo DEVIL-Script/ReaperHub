@@ -19958,13 +19958,13 @@
   {
     "userId": "2e822ebb2663d7a2a2173e174b617c70c7c9d95e579b3069a934ead017f0eadb",
     "key": "DEVIL-5966-6FEB-266F-DED1",
-    "validation": "9521a83648ca6afe2607d568045ebd07",
+    "validation": "57b0191fafb0b523c9d920e008a28edb",
     "createdAt": 1793997447083,
-    "expiresAt": 1796007788083,
-    "status": "EXPIRED",
+    "expiresAt": 1796532804465,
+    "status": "ACTIVE",
     "extensionCount": 1,
-    "totalExtensionCount": 19,
-    "lastExtensionDate": "2026-11-29",
+    "totalExtensionCount": 20,
+    "lastExtensionDate": "2026-12-05",
     "banned": false
   },
   {
@@ -20277,6 +20277,18 @@
     "extensionCount": 0,
     "totalExtensionCount": 0,
     "lastExtensionDate": "2026-12-04",
+    "banned": false
+  },
+  {
+    "userId": "4f6c28d2bc41cedf308e16bfd00d256adcdc6c9eacd9e27029a4a46b925b0d5e",
+    "key": "DEVIL-54AE-C889-1230-0DCE",
+    "validation": "f9a821db861f90a624eff2c5155e11e7",
+    "createdAt": 1796489604505,
+    "expiresAt": 1796532804505,
+    "status": "ACTIVE",
+    "extensionCount": 0,
+    "totalExtensionCount": 0,
+    "lastExtensionDate": "2026-12-05",
     "banned": false
   }
 ]
