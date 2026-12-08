@@ -20008,11 +20008,11 @@
     "key": "DEVIL-B3F2-CCE3-FC5C-841B",
     "validation": "ce56ede1a50adf8187052865d87cdf7d",
     "createdAt": 1794098837272,
-    "expiresAt": 1796618828103,
-    "status": "EXPIRED",
-    "extensionCount": 1,
-    "totalExtensionCount": 15,
-    "lastExtensionDate": "2026-12-06",
+    "expiresAt": 1796776666975,
+    "status": "ACTIVE",
+    "extensionCount": 2,
+    "totalExtensionCount": 17,
+    "lastExtensionDate": "2026-12-08",
     "banned": false
   },
   {
