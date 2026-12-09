@@ -20344,11 +20344,11 @@
     "key": "DEVIL-0ED6-1C16-1A8A-B354",
     "validation": "8a5ea0e7a83052ada9678bb2348bfafc",
     "createdAt": 1796759988540,
-    "expiresAt": 1796803188540,
-    "status": "EXPIRED",
-    "extensionCount": 0,
-    "totalExtensionCount": 0,
-    "lastExtensionDate": "2026-12-08",
+    "expiresAt": 1796900985542,
+    "status": "ACTIVE",
+    "extensionCount": 1,
+    "totalExtensionCount": 1,
+    "lastExtensionDate": "2026-12-09",
     "banned": false
   }
 ]
