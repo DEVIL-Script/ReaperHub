@@ -20362,5 +20362,17 @@
     "totalExtensionCount": 0,
     "lastExtensionDate": "2026-12-10",
     "banned": false
+  },
+  {
+    "userId": "15e73f6cbabffdf606116298fe5e953d418ea35357154d1e0242b18102f0979e",
+    "key": "DEVIL-71E8-BF29-D160-C5A2",
+    "validation": "339e7e9d1af75e79ba4f3df6d04e32a6",
+    "createdAt": 1796895850211,
+    "expiresAt": 1796939050211,
+    "status": "ACTIVE",
+    "extensionCount": 0,
+    "totalExtensionCount": 0,
+    "lastExtensionDate": "2026-12-10",
+    "banned": false
   }
 ]
