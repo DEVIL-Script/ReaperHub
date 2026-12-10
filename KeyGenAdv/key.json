@@ -18700,11 +18700,11 @@
     "key": "DEVIL-A03D-0C5C-3F46-AF9E",
     "validation": "cfc3859c163cefe7da2021fbc360533f",
     "createdAt": 1790406850847,
-    "expiresAt": 1796859080670,
-    "status": "EXPIRED",
+    "expiresAt": 1796926254787,
+    "status": "ACTIVE",
     "extensionCount": 1,
-    "totalExtensionCount": 19,
-    "lastExtensionDate": "2026-12-09",
+    "totalExtensionCount": 20,
+    "lastExtensionDate": "2026-12-10",
     "banned": false
   },
   {
