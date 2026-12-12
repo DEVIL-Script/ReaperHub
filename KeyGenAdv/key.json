@@ -20380,11 +20380,11 @@
     "key": "DEVIL-D0BC-162A-4E9D-B8DC",
     "validation": "97a447582126e605cc4dbf6b71eff198",
     "createdAt": 1796917381438,
-    "expiresAt": 1796960581438,
-    "status": "EXPIRED",
-    "extensionCount": 0,
-    "totalExtensionCount": 0,
-    "lastExtensionDate": "2026-12-10",
+    "expiresAt": 1797126858934,
+    "status": "ACTIVE",
+    "extensionCount": 1,
+    "totalExtensionCount": 1,
+    "lastExtensionDate": "2026-12-12",
     "banned": false
   }
 ]
