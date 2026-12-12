@@ -20248,11 +20248,11 @@
     "key": "DEVIL-9303-3066-BF09-34B8",
     "validation": "e3baccca3f7a71c6c28a22926707e2c7",
     "createdAt": 1796349532738,
-    "expiresAt": 1796914199261,
-    "status": "EXPIRED",
+    "expiresAt": 1797091530342,
+    "status": "ACTIVE",
     "extensionCount": 1,
-    "totalExtensionCount": 5,
-    "lastExtensionDate": "2026-12-10",
+    "totalExtensionCount": 6,
+    "lastExtensionDate": "2026-12-12",
     "banned": false
   },
   {
