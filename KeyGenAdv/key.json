@@ -19958,13 +19958,13 @@
   {
     "userId": "2e822ebb2663d7a2a2173e174b617c70c7c9d95e579b3069a934ead017f0eadb",
     "key": "DEVIL-5966-6FEB-266F-DED1",
-    "validation": "77ad5fe1c16ce9b62fe4c7c1145a2a09",
+    "validation": "078c1ce73dfcb4cc402f16d3037c4bb8",
     "createdAt": 1793997447083,
-    "expiresAt": 1796576004465,
-    "status": "EXPIRED",
+    "expiresAt": 1797088795207,
+    "status": "ACTIVE",
     "extensionCount": 1,
-    "totalExtensionCount": 21,
-    "lastExtensionDate": "2026-12-06",
+    "totalExtensionCount": 22,
+    "lastExtensionDate": "2026-12-12",
     "banned": false
   },
   {
