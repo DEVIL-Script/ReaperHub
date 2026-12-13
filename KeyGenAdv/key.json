@@ -20402,12 +20402,12 @@
   {
     "userId": "016f9a6e2d4b42e6f8ee32e1280e766859d23844e2fd9dfd4800aab846d67deb",
     "key": "DEVIL-5F68-7FE8-1076-B480",
-    "validation": "df62f965abffaf9aa107de0c07370a56",
+    "validation": "84a258ebda684792b949da760c9dfa1b",
     "createdAt": 1797182457971,
-    "expiresAt": 1797225657971,
+    "expiresAt": 1797268857971,
     "status": "ACTIVE",
-    "extensionCount": 0,
-    "totalExtensionCount": 0,
+    "extensionCount": 1,
+    "totalExtensionCount": 1,
     "lastExtensionDate": "2026-12-13",
     "banned": false
   }
