@@ -16468,11 +16468,11 @@
     "key": "DEVIL-B2FF-2098-4AE4-1C55",
     "validation": "021f98e89a1b2b81ed65715abdf6d515",
     "createdAt": 1785025622029,
-    "expiresAt": 1797163605868,
-    "status": "EXPIRED",
-    "extensionCount": 3,
-    "totalExtensionCount": 10,
-    "lastExtensionDate": "2026-12-12",
+    "expiresAt": 1797235579694,
+    "status": "ACTIVE",
+    "extensionCount": 1,
+    "totalExtensionCount": 11,
+    "lastExtensionDate": "2026-12-13",
     "banned": false
   },
   {
