@@ -1972,11 +1972,11 @@
     "key": "DEVIL-8F4C-B1ED-2421-0939",
     "validation": "6ac7850f508cada468fe46e83ac51788",
     "createdAt": 1777210992760,
-    "expiresAt": 1797118676359,
-    "status": "EXPIRED",
+    "expiresAt": 1797169488980,
+    "status": "ACTIVE",
     "extensionCount": 1,
-    "totalExtensionCount": 33,
-    "lastExtensionDate": "2026-12-12",
+    "totalExtensionCount": 34,
+    "lastExtensionDate": "2026-12-13",
     "banned": false
   },
   {
