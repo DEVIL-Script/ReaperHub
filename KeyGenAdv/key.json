@@ -9554,13 +9554,13 @@
   {
     "userId": "edda7cd8cf1e4243dcae2bfc6c02a0769bdcba44bad7287eeca52f67800f0e7b",
     "key": "DEVIL-F19D-82EA-96C3-D77F",
-    "validation": "2457cded76b98d2b4aeb6b5bec471915",
+    "validation": "6122fae1b365db030771c2a8ddd9b72b",
     "createdAt": 1782829728516,
-    "expiresAt": 1795613768522,
-    "status": "EXPIRED",
+    "expiresAt": 1797206143182,
+    "status": "ACTIVE",
     "extensionCount": 1,
-    "totalExtensionCount": 2,
-    "lastExtensionDate": "2026-11-25",
+    "totalExtensionCount": 3,
+    "lastExtensionDate": "2026-12-13",
     "banned": false
   },
   {
