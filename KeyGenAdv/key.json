@@ -6568,11 +6568,11 @@
     "key": "DEVIL-13A7-E46E-C878-AA11",
     "validation": "3e77bfd9ab1444e93b3135822207a252",
     "createdAt": 1782696289668,
-    "expiresAt": 1797247683053,
-    "status": "EXPIRED",
+    "expiresAt": 1797379064162,
+    "status": "ACTIVE",
     "extensionCount": 1,
-    "totalExtensionCount": 28,
-    "lastExtensionDate": "2026-12-13",
+    "totalExtensionCount": 29,
+    "lastExtensionDate": "2026-12-15",
     "banned": false
   },
   {
