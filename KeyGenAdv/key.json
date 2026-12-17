@@ -20429,10 +20429,22 @@
     "validation": "8c550f7c842849d4a0de03c7887432e8",
     "createdAt": 1797449495034,
     "expiresAt": 1797492695034,
-    "status": "ACTIVE",
+    "status": "EXPIRED",
     "extensionCount": 0,
     "totalExtensionCount": 0,
     "lastExtensionDate": "2026-12-16",
+    "banned": false
+  },
+  {
+    "userId": "e69ccc056a646aec750cde395c75ea4dac4c7ce52d200ebb3ab6e056390195e4",
+    "key": "DEVIL-8D69-391E-0A3E-73BC",
+    "validation": "ff28bd7755f57a48d4349975b27afc94",
+    "createdAt": 1797507173034,
+    "expiresAt": 1797550373034,
+    "status": "ACTIVE",
+    "extensionCount": 0,
+    "totalExtensionCount": 0,
+    "lastExtensionDate": "2026-12-17",
     "banned": false
   }
 ]
