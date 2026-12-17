@@ -5753,7 +5753,7 @@
     "validation": "d4574e47a6b0e59f715a1a9a57e4ba44",
     "createdAt": 1782674345796,
     "expiresAt": 1797476341270,
-    "status": "ACTIVE",
+    "status": "EXPIRED",
     "extensionCount": 1,
     "totalExtensionCount": 36,
     "lastExtensionDate": "2026-12-16",
@@ -8980,11 +8980,11 @@
     "key": "DEVIL-F803-70D1-D939-01A7",
     "validation": "b97b52a26a433b1b0e42bfde79a7ff14",
     "createdAt": 1782795219982,
-    "expiresAt": 1797462156870,
+    "expiresAt": 1797528647320,
     "status": "ACTIVE",
     "extensionCount": 1,
-    "totalExtensionCount": 10,
-    "lastExtensionDate": "2026-12-16",
+    "totalExtensionCount": 11,
+    "lastExtensionDate": "2026-12-17",
     "banned": false
   },
   {
