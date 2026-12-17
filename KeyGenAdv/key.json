@@ -20392,11 +20392,11 @@
     "key": "DEVIL-1DE6-7DEC-1C62-B8A4",
     "validation": "22ea455f320916b92fb892bb4b5101f8",
     "createdAt": 1797105156870,
-    "expiresAt": 1797148356870,
-    "status": "EXPIRED",
-    "extensionCount": 0,
-    "totalExtensionCount": 0,
-    "lastExtensionDate": "2026-12-12",
+    "expiresAt": 1797584892739,
+    "status": "ACTIVE",
+    "extensionCount": 1,
+    "totalExtensionCount": 1,
+    "lastExtensionDate": "2026-12-17",
     "banned": false
   },
   {
