@@ -11500,11 +11500,11 @@
     "key": "DEVIL-2E28-0F4C-1DEC-F9E4",
     "validation": "25c9220f7c62d7019f5193e98c858eec",
     "createdAt": 1783028454302,
-    "expiresAt": 1783071654302,
-    "status": "EXPIRED",
-    "extensionCount": 0,
-    "totalExtensionCount": 0,
-    "lastExtensionDate": "2026-07-02",
+    "expiresAt": 1797674588734,
+    "status": "ACTIVE",
+    "extensionCount": 1,
+    "totalExtensionCount": 1,
+    "lastExtensionDate": "2026-12-18",
     "banned": false
   },
   {
