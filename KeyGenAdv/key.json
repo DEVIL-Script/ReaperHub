@@ -20164,11 +20164,11 @@
     "key": "DEVIL-7DB9-A171-D7AD-E588",
     "validation": "4b8fc587bae024e4da7cb18ec469c8a1",
     "createdAt": 1795217842852,
-    "expiresAt": 1797373765361,
-    "status": "EXPIRED",
+    "expiresAt": 1797673522832,
+    "status": "ACTIVE",
     "extensionCount": 1,
-    "totalExtensionCount": 12,
-    "lastExtensionDate": "2026-12-15",
+    "totalExtensionCount": 13,
+    "lastExtensionDate": "2026-12-18",
     "banned": false
   },
   {
