@@ -19334,13 +19334,13 @@
   {
     "userId": "29470c6786fb7e096e874cc0eb03f49ec335f010ec7386eb9873a0cb78a95e51",
     "key": "DEVIL-C700-1D2E-C2C6-0147",
-    "validation": "88d550622f6aad30fe2ca92c87f0291c",
+    "validation": "732eb7ad359eb66c7289fd4b82c01e90",
     "createdAt": 1792259667944,
-    "expiresAt": 1797407340665,
-    "status": "EXPIRED",
+    "expiresAt": 1797625828834,
+    "status": "ACTIVE",
     "extensionCount": 1,
-    "totalExtensionCount": 17,
-    "lastExtensionDate": "2026-12-15",
+    "totalExtensionCount": 18,
+    "lastExtensionDate": "2026-12-18",
     "banned": false
   },
   {
