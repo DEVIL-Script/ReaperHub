@@ -8980,10 +8980,10 @@
     "key": "DEVIL-F803-70D1-D939-01A7",
     "validation": "b97b52a26a433b1b0e42bfde79a7ff14",
     "createdAt": 1782795219982,
-    "expiresAt": 1797661114860,
+    "expiresAt": 1797704314860,
     "status": "ACTIVE",
-    "extensionCount": 2,
-    "totalExtensionCount": 14,
+    "extensionCount": 3,
+    "totalExtensionCount": 15,
     "lastExtensionDate": "2026-12-18",
     "banned": false
   },
