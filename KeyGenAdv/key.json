@@ -20450,12 +20450,12 @@
   {
     "userId": "2a628d15d2b856183883347a69c40fa33dea2a0bd9eda4585a475e49f909d46a",
     "key": "DEVIL-EDD5-B5BA-923C-A14B",
-    "validation": "cc2f5b97a86b5158b301f5072a88142e",
+    "validation": "e9425d776f11f757c990d20da7399bf3",
     "createdAt": 1797586500876,
-    "expiresAt": 1797629700876,
+    "expiresAt": 1797672900876,
     "status": "ACTIVE",
-    "extensionCount": 0,
-    "totalExtensionCount": 0,
+    "extensionCount": 1,
+    "totalExtensionCount": 1,
     "lastExtensionDate": "2026-12-18",
     "banned": false
   }
