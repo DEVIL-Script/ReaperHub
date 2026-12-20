@@ -20464,11 +20464,11 @@
     "key": "DEVIL-376E-A4C1-0283-ECD8",
     "validation": "727584a5b4a9badb10f4e5b0441bb944",
     "createdAt": 1797681056935,
-    "expiresAt": 1797724256935,
-    "status": "EXPIRED",
-    "extensionCount": 0,
-    "totalExtensionCount": 0,
-    "lastExtensionDate": "2026-12-19",
+    "expiresAt": 1797790882912,
+    "status": "ACTIVE",
+    "extensionCount": 1,
+    "totalExtensionCount": 1,
+    "lastExtensionDate": "2026-12-20",
     "banned": false
   },
   {
