@@ -20452,11 +20452,11 @@
     "key": "DEVIL-EDD5-B5BA-923C-A14B",
     "validation": "e9425d776f11f757c990d20da7399bf3",
     "createdAt": 1797586500876,
-    "expiresAt": 1797817650299,
-    "status": "EXPIRED",
+    "expiresAt": 1797918474420,
+    "status": "ACTIVE",
     "extensionCount": 1,
-    "totalExtensionCount": 3,
-    "lastExtensionDate": "2026-12-20",
+    "totalExtensionCount": 4,
+    "lastExtensionDate": "2026-12-21",
     "banned": false
   },
   {
