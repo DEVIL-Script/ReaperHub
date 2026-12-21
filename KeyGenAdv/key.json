@@ -20500,10 +20500,10 @@
     "key": "DEVIL-0231-01EF-D3E0-543B",
     "validation": "c0e31d5182575206ec602049db50e880",
     "createdAt": 1797771138888,
-    "expiresAt": 1797897978398,
+    "expiresAt": 1797941178398,
     "status": "ACTIVE",
-    "extensionCount": 1,
-    "totalExtensionCount": 1,
+    "extensionCount": 2,
+    "totalExtensionCount": 2,
     "lastExtensionDate": "2026-12-21",
     "banned": false
   },
