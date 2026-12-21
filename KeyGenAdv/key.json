@@ -2656,11 +2656,11 @@
     "key": "DEVIL-FC4A-14DB-15EE-23DF",
     "validation": "28dc8ea442612752c2c5ac442583f627",
     "createdAt": 1778602934591,
-    "expiresAt": 1797795484028,
-    "status": "EXPIRED",
+    "expiresAt": 1797895144902,
+    "status": "ACTIVE",
     "extensionCount": 1,
-    "totalExtensionCount": 14,
-    "lastExtensionDate": "2026-12-20",
+    "totalExtensionCount": 15,
+    "lastExtensionDate": "2026-12-21",
     "banned": false
   },
   {
