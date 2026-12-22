@@ -3400,11 +3400,11 @@
     "key": "DEVIL-2569-AABE-20A8-43C4",
     "validation": "cada677b655192998542a3e91c4eb84b",
     "createdAt": 1780692681844,
-    "expiresAt": 1781457575683,
-    "status": "EXPIRED",
+    "expiresAt": 1797963670782,
+    "status": "ACTIVE",
     "extensionCount": 1,
-    "totalExtensionCount": 6,
-    "lastExtensionDate": "2026-06-14",
+    "totalExtensionCount": 7,
+    "lastExtensionDate": "2026-12-22",
     "banned": false
   },
   {
