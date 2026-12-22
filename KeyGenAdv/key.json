@@ -1070,12 +1070,12 @@
   {
     "userId": "aa4aa9f001cd3ee9aa8fd322625b12f58c5baa8509761badb09c8f041eb80527",
     "key": "DEVIL-EE70-950B-F651-79E4",
-    "validation": "f00d2493758aec47bf91faff8e84b472",
+    "validation": "f250006394458af1756a3824892dd508",
     "createdAt": 1775557181742,
-    "expiresAt": 1797968604089,
-    "status": "EXPIRED",
-    "extensionCount": 1,
-    "totalExtensionCount": 21,
+    "expiresAt": 1798018342278,
+    "status": "ACTIVE",
+    "extensionCount": 2,
+    "totalExtensionCount": 22,
     "lastExtensionDate": "2026-12-22",
     "banned": false
   },
