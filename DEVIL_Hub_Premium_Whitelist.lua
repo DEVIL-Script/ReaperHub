@@ -676,7 +676,8 @@ local DiscordWhitelist = {
     ["e678e5d160a0b64475dd3175530a7c7e"] = {discordId = "6f7532beaf4bc744ceb89b2816d345ca9abe60af1edae23998c3c67cae8c3605", active = true},
     ["d64872d5bc018ed93593d66ddde3d158"] = {discordId = "6f7532beaf4bc744ceb89b2816d345ca9abe60af1edae23998c3c67cae8c3605", active = true},
     ["63fecb3490795d3c769b8e4eb2b292df"] = {discordId = "8dc397cd515d82416c13840976fb9909d8cda26d8ddee27feb006217fa448f97", active = true},
-    ["86f4f2d8c0cc262d6a02b6009d3b6b5f"] = {discordId = "6f7532beaf4bc744ceb89b2816d345ca9abe60af1edae23998c3c67cae8c3605", active = true}
+    ["86f4f2d8c0cc262d6a02b6009d3b6b5f"] = {discordId = "6f7532beaf4bc744ceb89b2816d345ca9abe60af1edae23998c3c67cae8c3605", active = true},
+    ["47e71051781f864955c4f6438ebee955"] = {discordId = "ec2d39e9a897c3b1ec6d100b57819b110e985dc2ad5820fa0747a9dc2c5943f9", active = true}
 }
 
 return DiscordWhitelist
